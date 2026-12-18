@@ -1,0 +1,12 @@
+torch
+torchvision
+transformers
+Pillow
+google-genai
+python-dotenv
+pycocotools
+nltk
+matplotlib
+numpy
+streamlit
+tqdm

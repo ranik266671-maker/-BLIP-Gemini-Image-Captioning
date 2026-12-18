@@ -1,0 +1,121 @@
+[
+    {
+        "image_id": 139,
+        "caption": "A furnished living room featuring a flat-screen television.",
+        "blip_caption": "a living room filled with furniture and a flat screen tv"
+    },
+    {
+        "image_id": 285,
+        "blip_caption": "a close up of a brown bear in the grass",
+        "caption": "A detailed close-up of a brown bear surrounded by grass.",
+        "status": "success"
+    },
+    {
+        "image_id": 632,
+        "blip_caption": "a bedroom with a bed and a book shelf",
+        "caption": "A bedroom furnished with a bed and a bookshelf.",
+        "status": "success"
+    },
+    {
+        "image_id": 724,
+        "blip_caption": "a red stop sign sitting on the side of a road",
+        "caption": "A red stop sign standing on the side of a road.",
+        "status": "success"
+    },
+    {
+        "image_id": 776,
+        "blip_caption": "two brown teddy bears",
+        "caption": "A pair of plush brown teddy bears.",
+        "status": "success"
+    },
+    {
+        "image_id": 785,
+        "blip_caption": "a woman in a red jacket skiing down a hill",
+        "caption": "A woman wearing a red jacket skis down a snowy hill.",
+        "status": "success"
+    },
+    {
+        "image_id": 802,
+        "blip_caption": "a kitchen with a white refrigerator and a white stove",
+        "caption": "a kitchen with a white refrigerator and a white stove",
+        "status": "fallback"
+    },
+    {
+        "image_id": 872,
+        "blip_caption": "a baseball player running towards a base during a game",
+        "caption": "A baseball player sprinting toward a base during a game.",
+        "status": "success"
+    },
+    {
+        "image_id": 885,
+        "blip_caption": "a man playing tennis on a tennis court",
+        "caption": "A male tennis player in action on the court.",
+        "status": "success"
+    },
+    {
+        "image_id": 1000,
+        "blip_caption": "a group of kids standing on a tennis court",
+        "caption": "A group of children standing together on a tennis court.",
+        "status": "success"
+    },
+    {
+        "image_id": 1268,
+        "blip_caption": "a bridge over the water",
+        "caption": "A bridge spanning across the water.",
+        "status": "success"
+    },
+    {
+        "image_id": 1296,
+        "blip_caption": "a woman taking a picture with her cell phone",
+        "caption": "A woman holding up her smartphone to take a photo.",
+        "status": "success"
+    },
+    {
+        "image_id": 1353,
+        "blip_caption": "a group of people riding on top of a roller coaster",
+        "caption": "A group of people riding a roller coaster.",
+        "status": "success"
+    },
+    {
+        "image_id": 1425,
+        "blip_caption": "the plate is white",
+        "caption": "A plain white plate.",
+        "status": "success"
+    },
+    {
+        "image_id": 1490,
+        "blip_caption": "a body of water",
+        "caption": "A wide expanse of open water.",
+        "status": "success"
+    },
+    {
+        "image_id": 1503,
+        "blip_caption": "a white computer desk",
+        "caption": "A simple white computer desk with a clean finish.",
+        "status": "success"
+    },
+    {
+        "image_id": 1532,
+        "blip_caption": "a bunch of cars driving under a bridge",
+        "caption": "Cars traveling along a road beneath a bridge.",
+        "status": "success"
+    },
+    {
+        "image_id": 1584,
+        "blip_caption": "a red double decker bus on a city street",
+        "caption": "a red double decker bus on a city street",
+        "status": "fallback"
+    },
+    {
+        "image_id": 1675,
+        "blip_caption": "a black and white cat sitting on top of a computer",
+        "caption": "a black and white cat sitting on top of a computer",
+        "status": "fallback"
+    },
+    {
+        "image_id": 1761,
+        "blip_caption": "two planes flying in the sky over a bridge",
+        "caption": "two planes flying in the sky over a bridge",
+        "status": "fallback"
+    }
+]

@@ -1,0 +1,9 @@
+BLIP Model
+BLEU Score: 0.3213
+METEOR Score: 0.4825
+
+BLIP + Gemini Model
+BLEU Score: 0.2725
+METEOR Score: 0.4612
+
+Images Evaluated: 20
